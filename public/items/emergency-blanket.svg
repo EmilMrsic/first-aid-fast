@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#fef3c7"/>
+      <stop offset="100%" style="stop-color:#fde68a"/>
+    </linearGradient>
+    <linearGradient id="foil" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#fcd34d"/>
+      <stop offset="30%" style="stop-color:#fbbf24"/>
+      <stop offset="60%" style="stop-color:#f59e0b"/>
+      <stop offset="100%" style="stop-color:#fcd34d"/>
+    </linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#bg)" rx="16"/>
+  <rect x="40" y="50" width="120" height="90" fill="url(#foil)" stroke="#d97706" stroke-width="2" rx="4"/>
+  <path d="M 50 60 L 150 60 M 50 80 L 150 80 M 50 100 L 150 100 M 50 120 L 150 120" stroke="#b45309" stroke-width="1" opacity="0.3"/>
+  <rect x="60" y="70" width="80" height="50" fill="none" stroke="#92400e" stroke-width="2" rx="2"/>
+  <text x="100" y="100" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#78350f">EMERGENCY</text>
+  <text x="100" y="180" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="600" fill="#92400e">Emergency Blanket</text>
+</svg>

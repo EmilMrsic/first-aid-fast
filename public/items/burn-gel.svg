@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#fee2e2"/>
+      <stop offset="100%" style="stop-color:#fecaca"/>
+    </linearGradient>
+    <linearGradient id="tube" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#ffffff"/>
+      <stop offset="100%" style="stop-color:#f0f0f0"/>
+    </linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#bg)" rx="16"/>
+  <rect x="60" y="50" width="80" height="100" fill="url(#tube)" stroke="#ef4444" stroke-width="2" rx="8"/>
+  <rect x="70" y="40" width="60" height="20" fill="#ef4444" rx="4"/>
+  <rect x="75" y="35" width="50" height="10" fill="#dc2626" rx="3"/>
+  <text x="100" y="55" text-anchor="middle" font-family="system-ui, sans-serif" font-size="8" font-weight="600" fill="#ffffff">BURN</text>
+  <text x="100" y="90" text-anchor="middle" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#ef4444">GEL</text>
+  <text x="100" y="110" text-anchor="middle" font-family="system-ui, sans-serif" font-size="8" fill="#666">Relief</text>
+  <circle cx="100" cy="130" r="8" fill="#60a5fa" opacity="0.6"/>
+  <text x="100" y="180" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" font-weight="600" fill="#dc2626">Burn Gel</text>
+</svg>

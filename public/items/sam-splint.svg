@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#fef3c7"/>
+      <stop offset="100%" style="stop-color:#fde68a"/>
+    </linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#bg)" rx="16"/>
+  <rect x="30" y="60" width="140" height="80" fill="#f97316" stroke="#ea580c" stroke-width="2" rx="4"/>
+  <rect x="40" y="70" width="120" height="60" fill="#fed7aa" rx="2"/>
+  <line x1="50" y1="85" x2="150" y2="85" stroke="#fdba74" stroke-width="2"/>
+  <line x1="50" y1="100" x2="150" y2="100" stroke="#fdba74" stroke-width="2"/>
+  <line x1="50" y1="115" x2="150" y2="115" stroke="#fdba74" stroke-width="2"/>
+  <text x="100" y="55" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#c2410c">SAM</text>
+  <text x="100" y="180" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" font-weight="600" fill="#c2410c">SAM Splint</text>
+</svg>

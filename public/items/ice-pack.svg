@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#e0f2fe"/>
+      <stop offset="100%" style="stop-color:#bae6fd"/>
+    </linearGradient>
+    <linearGradient id="pack" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0ea5e9"/>
+      <stop offset="100%" style="stop-color:#0284c7"/>
+    </linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#bg)" rx="16"/>
+  <rect x="40" y="45" width="120" height="100" fill="url(#pack)" stroke="#0369a1" stroke-width="2" rx="12"/>
+  <text x="100" y="80" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#ffffff">INSTANT</text>
+  <text x="100" y="100" text-anchor="middle" font-family="system-ui, sans-serif" font-size="18" font-weight="800" fill="#ffffff">COLD</text>
+  <text x="100" y="120" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#ffffff">PACK</text>
+  <path d="M 70 130 L 75 125 L 80 135 L 85 120 L 90 130" stroke="#bae6fd" stroke-width="2" fill="none"/>
+  <path d="M 110 130 L 115 125 L 120 135 L 125 120 L 130 130" stroke="#bae6fd" stroke-width="2" fill="none"/>
+  <text x="100" y="180" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" font-weight="600" fill="#0369a1">Ice Pack</text>
+</svg>

@@ -1,0 +1,97 @@
+{
+  "name": "First Aid Fast",
+  "short_name": "First Aid",
+  "description": "Your AI-powered first aid companion. Get instant guidance for emergencies, scan your kit, and stay prepared.",
+  "start_url": "/emergency",
+  "display": "standalone",
+  "background_color": "#F0F9FF",
+  "theme_color": "#3B82F6",
+  "orientation": "portrait-primary",
+  "scope": "/",
+  "lang": "en-US",
+  "icons": [
+    {
+      "src": "/icons/icon-72.png",
+      "sizes": "72x72",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-96.png",
+      "sizes": "96x96",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-128.png",
+      "sizes": "128x128",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-144.png",
+      "sizes": "144x144",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-152.png",
+      "sizes": "152x152",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icons/icon-384.png",
+      "sizes": "384x384",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["health", "medical", "lifestyle"],
+  "shortcuts": [
+    {
+      "name": "Emergency Help",
+      "short_name": "Emergency",
+      "description": "Get immediate first aid guidance",
+      "url": "/emergency",
+      "icons": [{ "src": "/icons/emergency-icon.png", "sizes": "96x96" }]
+    },
+    {
+      "name": "Scan Kit",
+      "short_name": "Scan",
+      "description": "Scan your first aid kit",
+      "url": "/scan",
+      "icons": [{ "src": "/icons/scan-icon.png", "sizes": "96x96" }]
+    },
+    {
+      "name": "First Aid Kit",
+      "short_name": "Kit",
+      "description": "View your first aid kit inventory",
+      "url": "/kit",
+      "icons": [{ "src": "/icons/icon-96.png", "sizes": "96x96" }]
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "/screenshots/emergency.png",
+      "sizes": "1080x1920",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "Emergency guidance screen"
+    }
+  ],
+  "related_applications": [],
+  "prefer_related_applications": false
+}

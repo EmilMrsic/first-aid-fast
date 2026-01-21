@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#d1fae5"/>
+      <stop offset="100%" style="stop-color:#a7f3d0"/>
+    </linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#bg)" rx="16"/>
+  <rect x="45" y="55" width="110" height="80" fill="#ffffff" stroke="#10b981" stroke-width="2" rx="6"/>
+  <rect x="55" y="45" width="90" height="20" fill="#10b981" rx="4"/>
+  <text x="100" y="60" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="600" fill="#ffffff">ANTISEPTIC</text>
+  <line x1="60" y1="80" x2="140" y2="80" stroke="#d1fae5" stroke-width="2"/>
+  <line x1="60" y1="95" x2="140" y2="95" stroke="#d1fae5" stroke-width="2"/>
+  <line x1="60" y1="110" x2="140" y2="110" stroke="#d1fae5" stroke-width="2"/>
+  <circle cx="75" cy="125" r="3" fill="#10b981"/>
+  <circle cx="100" cy="125" r="3" fill="#10b981"/>
+  <circle cx="125" cy="125" r="3" fill="#10b981"/>
+  <text x="100" y="180" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#065f46">Antiseptic Wipes</text>
+</svg>

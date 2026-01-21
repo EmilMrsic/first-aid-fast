@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#fce7f3"/>
+      <stop offset="100%" style="stop-color:#fbcfe8"/>
+    </linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#bg)" rx="16"/>
+  <rect x="55" y="45" width="90" height="110" fill="#ffffff" stroke="#ec4899" stroke-width="2" rx="8"/>
+  <rect x="55" y="45" width="90" height="30" fill="#ec4899" rx="8 8 0 0"/>
+  <text x="100" y="67" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#ffffff">BENADRYL</text>
+  <text x="100" y="100" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" fill="#ec4899">25mg</text>
+  <ellipse cx="80" cy="125" rx="10" ry="6" fill="#f9a8d4"/>
+  <ellipse cx="100" cy="125" rx="10" ry="6" fill="#f9a8d4"/>
+  <ellipse cx="120" cy="125" rx="10" ry="6" fill="#f9a8d4"/>
+  <ellipse cx="90" cy="140" rx="10" ry="6" fill="#f9a8d4"/>
+  <ellipse cx="110" cy="140" rx="10" ry="6" fill="#f9a8d4"/>
+  <text x="100" y="180" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#be185d">Antihistamine</text>
+</svg>

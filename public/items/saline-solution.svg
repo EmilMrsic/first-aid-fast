@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#e0f2fe"/>
+      <stop offset="100%" style="stop-color:#bae6fd"/>
+    </linearGradient>
+    <linearGradient id="liquid" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#e0f2fe"/>
+      <stop offset="100%" style="stop-color:#7dd3fc"/>
+    </linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#bg)" rx="16"/>
+  <path d="M 80 45 L 80 55 L 65 55 L 65 140 Q 65 150 75 150 L 125 150 Q 135 150 135 140 L 135 55 L 120 55 L 120 45 Z" fill="#ffffff" stroke="#0ea5e9" stroke-width="2"/>
+  <rect x="80" y="38" width="40" height="12" fill="#0ea5e9" rx="2"/>
+  <rect x="70" y="80" width="60" height="65" fill="url(#liquid)" rx="2"/>
+  <text x="100" y="72" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9" font-weight="600" fill="#0369a1">SALINE</text>
+  <text x="100" y="115" text-anchor="middle" font-family="system-ui, sans-serif" font-size="8" fill="#0369a1">0.9%</text>
+  <text x="100" y="180" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#0369a1">Saline Solution</text>
+</svg>

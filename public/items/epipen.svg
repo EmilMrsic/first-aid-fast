@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#fef3c7"/>
+      <stop offset="100%" style="stop-color:#fde68a"/>
+    </linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#bg)" rx="16"/>
+  <rect x="75" y="35" width="50" height="130" fill="#f97316" stroke="#ea580c" stroke-width="2" rx="6"/>
+  <rect x="80" y="40" width="40" height="30" fill="#fdba74" rx="3"/>
+  <rect x="85" y="45" width="30" height="20" fill="#ffffff" rx="2"/>
+  <text x="100" y="60" text-anchor="middle" font-family="system-ui, sans-serif" font-size="8" font-weight="700" fill="#c2410c">EPI</text>
+  <rect x="80" y="75" width="40" height="60" fill="#ffedd5" rx="3"/>
+  <circle cx="100" cy="105" r="15" fill="#f97316" stroke="#ea580c" stroke-width="2"/>
+  <text x="100" y="110" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" font-weight="800" fill="#ffffff">!</text>
+  <rect x="90" y="140" width="20" height="20" fill="#9a3412" rx="2"/>
+  <text x="100" y="180" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" font-weight="600" fill="#c2410c">EpiPen</text>
+</svg>

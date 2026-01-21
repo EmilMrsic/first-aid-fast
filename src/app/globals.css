@@ -1,26 +1,665 @@
 @import "tailwindcss";
 
+/* ===========================================
+   MEDICAL PROFESSIONAL DESIGN SYSTEM
+   Clean, clinical, trustworthy
+   Like a modern hospital interface
+   =========================================== */
+
+@theme {
+  /* Core Colors */
+  --color-background: hsl(var(--background));
+  --color-foreground: hsl(var(--foreground));
+  --color-card: hsl(var(--card));
+  --color-card-foreground: hsl(var(--card-foreground));
+  --color-popover: hsl(var(--popover));
+  --color-popover-foreground: hsl(var(--popover-foreground));
+  --color-primary: hsl(var(--primary));
+  --color-primary-foreground: hsl(var(--primary-foreground));
+  --color-secondary: hsl(var(--secondary));
+  --color-secondary-foreground: hsl(var(--secondary-foreground));
+  --color-muted: hsl(var(--muted));
+  --color-muted-foreground: hsl(var(--muted-foreground));
+  --color-accent: hsl(var(--accent));
+  --color-accent-foreground: hsl(var(--accent-foreground));
+  --color-destructive: hsl(var(--destructive));
+  --color-destructive-foreground: hsl(var(--destructive-foreground));
+  --color-border: hsl(var(--border));
+  --color-input: hsl(var(--input));
+  --color-ring: hsl(var(--ring));
+
+  /* Typography - Professional medical fonts */
+  --font-sans: var(--font-body), system-ui, sans-serif;
+  --font-display: var(--font-heading), var(--font-body), system-ui, sans-serif;
+  --font-mono: "SF Mono", ui-monospace, monospace;
+
+  /* Radius - Sharp, professional */
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+  --radius-xl: 10px;
+  --radius-2xl: 12px;
+  --radius-3xl: 16px;
+  --radius-full: 9999px;
+}
+
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  /* Medical Professional Palette - Light Mode */
+
+  /* Base - Clean clinical white */
+  --background: 210 20% 98%;
+  --foreground: 215 25% 15%;
+
+  /* Cards - Pure white with subtle shadow */
+  --card: 0 0% 100%;
+  --card-foreground: 215 25% 15%;
+
+  /* Popover */
+  --popover: 0 0% 100%;
+  --popover-foreground: 215 25% 15%;
+
+  /* Primary - Medical Blue (Trustworthy, Professional) */
+  --primary: 210 85% 45%;
+  --primary-foreground: 0 0% 100%;
+
+  /* Secondary - Light Gray */
+  --secondary: 210 15% 95%;
+  --secondary-foreground: 215 20% 35%;
+
+  /* Muted - Neutral Gray */
+  --muted: 210 15% 93%;
+  --muted-foreground: 215 15% 50%;
+
+  /* Accent - Soft Blue */
+  --accent: 210 60% 95%;
+  --accent-foreground: 210 70% 35%;
+
+  /* Destructive - Medical Red */
+  --destructive: 0 72% 50%;
+  --destructive-foreground: 0 0% 100%;
+
+  /* Borders - Subtle, clinical */
+  --border: 210 15% 88%;
+  --input: 210 15% 88%;
+  --ring: 210 85% 45%;
+
+  /* Radius */
+  --radius: 8px;
+
+  /* === Medical Semantic Colors === */
+
+  /* Success - Medical Green */
+  --safe: 152 60% 40%;
+  --safe-light: 152 50% 95%;
+  --safe-foreground: 152 60% 20%;
+
+  /* Warning - Amber */
+  --warning: 38 92% 50%;
+  --warning-light: 38 95% 94%;
+  --warning-foreground: 38 70% 25%;
+
+  /* Critical - Medical Red */
+  --critical: 0 72% 50%;
+  --critical-light: 0 80% 96%;
+  --critical-foreground: 0 60% 25%;
+
+  /* Info - Clinical Blue */
+  --info: 210 85% 50%;
+  --info-light: 210 80% 96%;
+  --info-foreground: 210 60% 25%;
+
+  /* === Supply Status === */
+  --supply-stocked: 152 60% 40%;
+  --supply-low: 38 92% 50%;
+  --supply-out: 0 72% 50%;
+
+  /* === Grade Colors === */
+  --grade-a: 152 60% 40%;
+  --grade-b: 210 85% 50%;
+  --grade-c: 38 92% 50%;
+  --grade-d: 25 85% 55%;
+  --grade-f: 0 72% 50%;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+.dark {
+  /* Medical Professional Palette - Dark Mode */
+  --background: 215 25% 9%;
+  --foreground: 210 15% 92%;
+
+  --card: 215 22% 12%;
+  --card-foreground: 210 15% 92%;
+
+  --popover: 215 22% 12%;
+  --popover-foreground: 210 15% 92%;
+
+  --primary: 210 80% 55%;
+  --primary-foreground: 215 25% 9%;
+
+  --secondary: 215 18% 18%;
+  --secondary-foreground: 210 12% 80%;
+
+  --muted: 215 18% 16%;
+  --muted-foreground: 210 12% 55%;
+
+  --accent: 210 50% 20%;
+  --accent-foreground: 210 60% 80%;
+
+  --destructive: 0 65% 55%;
+  --destructive-foreground: 0 0% 100%;
+
+  --border: 215 18% 20%;
+  --input: 215 18% 20%;
+  --ring: 210 80% 55%;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+/* ===========================================
+   EMERGENCY MODE
+   High contrast, clinical focus
+   Dark with clear visual hierarchy
+   =========================================== */
+.emergency-mode {
+  /* Backgrounds - Deep clinical dark */
+  --emergency-bg: 215 30% 8%;
+  --emergency-bg-elevated: 215 25% 11%;
+  --emergency-bg-card: 215 22% 14%;
+
+  /* Text - High contrast white */
+  --emergency-text: 0 0% 98%;
+  --emergency-text-secondary: 210 15% 75%;
+  --emergency-text-muted: 210 12% 50%;
+
+  /* Accent - Medical blue for trust */
+  --emergency-accent: 210 85% 55%;
+  --emergency-accent-hover: 210 85% 60%;
+
+  /* Status colors - Clear medical semantics */
+  --emergency-critical: 0 72% 55%;
+  --emergency-warning: 38 92% 55%;
+  --emergency-success: 152 60% 45%;
+
+  /* Supply status in emergency mode */
+  --supply-in-stock: 152 60% 45%;
+  --supply-low: 38 92% 55%;
+  --supply-out: 0 72% 55%;
+
+  background-color: hsl(var(--emergency-bg));
+  color: hsl(var(--emergency-text));
+}
+
+/* Emergency Typography - Maximum clarity */
+.emergency-mode {
+  --text-xs: 13px;
+  --text-sm: 15px;
+  --text-base: 17px;
+  --text-lg: 20px;
+  --text-xl: 24px;
+  --text-2xl: 30px;
+  --text-3xl: 36px;
+
+  --leading-tight: 1.25;
+  --leading-normal: 1.5;
+  --leading-relaxed: 1.65;
+}
+
+/* Emergency Touch Targets */
+.emergency-mode {
+  --touch-min: 48px;
+  --touch-primary: 56px;
+  --gap-elements: 12px;
+  --gap-sections: 24px;
+}
+
+/* ===========================================
+   BASE STYLES
+   =========================================== */
+* {
+  border-color: hsl(var(--border));
+}
+
+html {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+  scroll-behavior: smooth;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background-color: hsl(var(--background));
+  color: hsl(var(--foreground));
+  font-feature-settings: "ss01", "cv01";
+  letter-spacing: -0.011em;
+}
+
+/* Minimum touch targets (WCAG) */
+button,
+a,
+input,
+select,
+textarea {
+  min-height: 44px;
+}
+
+/* ===========================================
+   TYPOGRAPHY UTILITIES
+   =========================================== */
+.font-display {
+  font-family: var(--font-display);
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+/* ===========================================
+   CARD STYLES
+   Clean, professional elevation
+   =========================================== */
+.card-soft {
+  background: hsl(var(--card));
+  border-radius: var(--radius-lg);
+  border: 1px solid hsl(var(--border));
+  box-shadow: 0 1px 3px hsl(var(--foreground) / 0.04);
+}
+
+.card-elevated {
+  background: hsl(var(--card));
+  border-radius: var(--radius-lg);
+  border: 1px solid hsl(var(--border));
+  box-shadow:
+    0 1px 3px hsl(var(--foreground) / 0.06),
+    0 4px 12px hsl(var(--foreground) / 0.04);
+}
+
+.card-interactive {
+  background: hsl(var(--card));
+  border-radius: var(--radius-lg);
+  border: 1px solid hsl(var(--border));
+  box-shadow: 0 1px 3px hsl(var(--foreground) / 0.04);
+  transition: all 0.15s ease;
+}
+
+.card-interactive:hover {
+  border-color: hsl(var(--primary) / 0.3);
+  box-shadow:
+    0 1px 3px hsl(var(--foreground) / 0.06),
+    0 4px 12px hsl(var(--foreground) / 0.06);
+}
+
+/* ===========================================
+   EMERGENCY COMPONENTS
+   =========================================== */
+
+/* Emergency step card - clinical and focused */
+.emergency-step-card {
+  background: hsl(var(--emergency-bg-card));
+  border: 1px solid hsl(var(--emergency-text) / 0.1);
+  border-radius: var(--radius-lg);
+  padding: 1.5rem;
+}
+
+/* Emergency instruction text - clear and authoritative */
+.emergency-instruction {
+  font-family: var(--font-display);
+  font-size: var(--text-xl, 24px);
+  font-weight: 500;
+  line-height: var(--leading-relaxed, 1.65);
+  color: hsl(var(--emergency-text));
+  letter-spacing: -0.015em;
+}
+
+/* Emergency warning - clear visibility */
+.emergency-warning {
+  background: hsl(var(--emergency-warning) / 0.12);
+  border-left: 3px solid hsl(var(--emergency-warning));
+  padding: 0.875rem 1rem;
+  border-radius: 0 var(--radius-md) var(--radius-md) 0;
+  color: hsl(var(--emergency-warning));
+}
+
+/* Floating 911 button - prominent and professional */
+.floating-911 {
+  width: 64px;
+  height: 64px;
+  border-radius: var(--radius-lg);
+  background: hsl(var(--emergency-critical));
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 17px;
+  letter-spacing: 0.02em;
+  box-shadow:
+    0 4px 12px hsl(var(--emergency-critical) / 0.35),
+    0 0 0 1px hsl(var(--emergency-critical) / 0.2);
+  z-index: 100;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.floating-911:hover {
+  transform: translateY(-2px);
+  box-shadow:
+    0 6px 16px hsl(var(--emergency-critical) / 0.4),
+    0 0 0 1px hsl(var(--emergency-critical) / 0.3);
+}
+
+.floating-911:active {
+  transform: translateY(0);
+}
+
+/* ===========================================
+   SUPPLY STATUS BADGES
+   =========================================== */
+.supply-stocked {
+  color: hsl(var(--supply-stocked));
+}
+
+.supply-low {
+  color: hsl(var(--supply-low));
+}
+
+.supply-out {
+  color: hsl(var(--supply-out));
+}
+
+.supply-in-stock {
+  color: hsl(var(--supply-stocked));
+}
+
+/* ===========================================
+   SCORE GRADE COLORS
+   =========================================== */
+.grade-a { color: hsl(var(--grade-a)); }
+.grade-b { color: hsl(var(--grade-b)); }
+.grade-c { color: hsl(var(--grade-c)); }
+.grade-d { color: hsl(var(--grade-d)); }
+.grade-f { color: hsl(var(--grade-f)); }
+
+.grade-a-bg { background: hsl(var(--grade-a) / 0.1); }
+.grade-b-bg { background: hsl(var(--grade-b) / 0.1); }
+.grade-c-bg { background: hsl(var(--grade-c) / 0.1); }
+.grade-d-bg { background: hsl(var(--grade-d) / 0.1); }
+.grade-f-bg { background: hsl(var(--grade-f) / 0.1); }
+
+/* ===========================================
+   CATEGORY COLORS
+   =========================================== */
+.category-bleeding {
+  --category-color: 0 72% 50%;
+  --category-bg: 0 70% 97%;
+}
+.category-breathing {
+  --category-color: 210 85% 50%;
+  --category-bg: 210 70% 97%;
+}
+.category-wound {
+  --category-color: 25 80% 50%;
+  --category-bg: 25 80% 97%;
+}
+.category-other {
+  --category-color: 215 20% 45%;
+  --category-bg: 215 20% 97%;
+}
+
+/* ===========================================
+   SEVERITY INDICATORS
+   =========================================== */
+.severity-mild {
+  background: hsl(var(--safe-light));
+  border-color: hsl(var(--safe) / 0.2);
+  color: hsl(var(--safe-foreground));
+}
+
+.severity-moderate {
+  background: hsl(var(--warning-light));
+  border-color: hsl(var(--warning) / 0.2);
+  color: hsl(var(--warning-foreground));
+}
+
+.severity-severe {
+  background: hsl(var(--critical-light));
+  border-color: hsl(var(--critical) / 0.2);
+  color: hsl(var(--critical-foreground));
+}
+
+.severity-emergency {
+  background: hsl(var(--critical));
+  border-color: hsl(var(--critical));
+  color: white;
+}
+
+/* ===========================================
+   ANIMATIONS
+   Subtle, professional
+   =========================================== */
+
+/* Page fade in */
+main {
+  animation: fadeIn 0.2s ease-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/* Slide animations */
+@keyframes slideInUp {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideInDown {
+  from {
+    opacity: 0;
+    transform: translateY(-12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideInLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes slideInRight {
+  from {
+    opacity: 0;
+    transform: translateX(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* Scale animation */
+@keyframes scaleIn {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* Score circle animation */
+@keyframes scoreReveal {
+  from {
+    stroke-dashoffset: 283;
+  }
+}
+
+/* Shimmer animation */
+@keyframes shimmer {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+/* Utility animation classes */
+.animate-fade-in {
+  animation: fadeIn 0.2s ease-out forwards;
+}
+
+.animate-slide-up {
+  animation: slideInUp 0.25s ease-out forwards;
+}
+
+.animate-slide-down {
+  animation: slideInDown 0.25s ease-out forwards;
+}
+
+.animate-slide-left {
+  animation: slideInLeft 0.25s ease-out forwards;
+}
+
+.animate-slide-right {
+  animation: slideInRight 0.25s ease-out forwards;
+}
+
+.animate-scale-in {
+  animation: scaleIn 0.2s ease-out forwards;
+}
+
+.animate-score {
+  animation: scoreReveal 1s ease-out forwards;
+}
+
+/* Stagger delays */
+.stagger-1 { animation-delay: 0.05s; }
+.stagger-2 { animation-delay: 0.1s; }
+.stagger-3 { animation-delay: 0.15s; }
+.stagger-4 { animation-delay: 0.2s; }
+.stagger-5 { animation-delay: 0.25s; }
+.stagger-6 { animation-delay: 0.3s; }
+
+/* ===========================================
+   SCROLLBAR - Minimal, clinical
+   =========================================== */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: hsl(var(--muted-foreground) / 0.2);
+  border-radius: var(--radius-full);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: hsl(var(--muted-foreground) / 0.3);
+}
+
+/* ===========================================
+   FOCUS STATES - Clear, accessible
+   =========================================== */
+:focus-visible {
+  outline: 2px solid hsl(var(--ring));
+  outline-offset: 2px;
+}
+
+/* ===========================================
+   SELECTION
+   =========================================== */
+::selection {
+  background: hsl(var(--primary) / 0.15);
+  color: hsl(var(--primary));
+}
+
+/* ===========================================
+   SAFE AREA - Mobile devices
+   =========================================== */
+.safe-area-inset {
+  padding-bottom: env(safe-area-inset-bottom, 0);
+}
+
+.safe-area-top {
+  padding-top: env(safe-area-inset-top, 0);
+}
+
+/* ===========================================
+   BUTTON EFFECTS
+   =========================================== */
+.press-effect {
+  transition: transform 0.1s ease;
+}
+
+.press-effect:active {
+  transform: scale(0.98);
+}
+
+/* ===========================================
+   LOADING STATES
+   =========================================== */
+.skeleton {
+  background: linear-gradient(
+    90deg,
+    hsl(var(--muted)) 0%,
+    hsl(var(--muted-foreground) / 0.06) 50%,
+    hsl(var(--muted)) 100%
+  );
+  background-size: 200% 100%;
+  animation: shimmer 1.5s ease-in-out infinite;
+  border-radius: var(--radius-md);
+}
+
+/* ===========================================
+   GLASSMORPHISM - For overlays
+   =========================================== */
+.glass {
+  background: hsl(var(--card) / 0.9);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+}
+
+.glass-dark {
+  background: hsl(var(--emergency-bg) / 0.9);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+}
+
+/* ===========================================
+   PRINT STYLES
+   =========================================== */
+@media print {
+  .no-print {
+    display: none !important;
+  }
+
+  body {
+    background: white;
+    color: black;
+  }
 }
